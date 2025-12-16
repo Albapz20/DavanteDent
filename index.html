@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>DavanteDent - Gestión de citas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="DavanteDent" class="logo">
+  <h1>Gestión de citas</h1>
+</header>
+
+<form id="formCita">
+  <input type="text" id="nombre" placeholder="Nombre" required>
+  <input type="text" id="apellidos" placeholder="Apellidos" required>
+  <input type="text" id="dni" placeholder="DNI" required>
+  <input type="tel" id="telefono" placeholder="Teléfono" required>
+  <input type="date" id="fechaNacimiento" name="fechaNacimiento" title="Fecha de nacimiento" required>
+  <input type="datetime-local" id="fechaCita" name="fechaCita" title="Fecha de la cita" required>
+  <textarea id="observaciones" placeholder="Observaciones"></textarea>
+  <button type="submit">Guardar cita</button>
+</form>
+
+<table id="tablaCitas">
+  <thead>
+    <tr>
+      <th>#</th><th>Fecha</th><th>Paciente</th><th>DNI</th><th>Teléfono</th><th>Observaciones</th><th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td colspan="7">Dato vacío</td></tr>
+  </tbody>
+</table>
+
+<footer>
+  <p class="footer-titulo">Clínica DavanteDent</p>
+  <p>📍 Calle Gran Vía, 12 - Granada | 📞 Tel: 958 123 456</p>
+  <p>✉️ Email: contacto@davantedent.com</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
